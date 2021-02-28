@@ -1,1 +1,1 @@
-Hi there, I will be responsible for developing the home page and the tables page of the website.
+Hi there, I will be responsible for developing the home page which will give an overview of the website and the tables page which will contain the top 10 teams of BPL of the website.
