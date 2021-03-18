@@ -1,1 +1,1 @@
-Hi there, I will be responsible for developing the home page which will give an overview of the website and the tables page which will contain the top 10 teams of BPL of the website.
+Hi there, IT crowd is going the make a MVC project on a Football league In which myself and Ahmed  will be responsible for developing the website and the rest of the team which includes Ashraf, Yiyi and Asrhpreet they will be responsible for the documentation of the project. 
