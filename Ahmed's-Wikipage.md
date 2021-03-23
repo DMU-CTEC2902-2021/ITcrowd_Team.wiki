@@ -1,1 +1,1 @@
-IT crowd will be making an MVC project on a Football league
+IT crowd will be making an MVC project on a Football league per the request our client. The requirements laid out by our client for the project includes 
