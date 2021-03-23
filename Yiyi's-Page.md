@@ -1,1 +1,1 @@
-This is Yiyi Chen's wiki page,I will finish UI diagram,modelling and analysis
+This is Yiyi Chen's wiki page,I will work together with Ashraf, I will focus on UI diagram,modelling and analysis,I will design a simple and clear UI diagram,analyze the data of the top 10 football teams,and perform modeling.
