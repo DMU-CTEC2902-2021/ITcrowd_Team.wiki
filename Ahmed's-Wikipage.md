@@ -1,1 +1,1 @@
-IT crowd will be making an MVC project on a Football league per the request our client. The requirements laid out by our client for the project includes making a website displaying the Premier League table 
+IT crowd will be making an MVC project on a Football league per the request our client. The requirements laid out by our client for the project includes making a website displaying the Premier League table highlighting the 10 teams on the table
