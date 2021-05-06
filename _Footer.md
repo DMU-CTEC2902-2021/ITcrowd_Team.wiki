@@ -1,0 +1,1 @@
+![https://i.loli.net/2021/05/06/UwRjQbNrt47zBlk.png](UI diagram)
